@@ -37,10 +37,10 @@ a{color:var(--red);text-underline-offset:3px}img,video{display:block;width:100%;
 #grid{display:grid;gap:12px}
 .card{display:grid;grid-template-columns:128px minmax(0,1fr);background:var(--tint);border-radius:8px;overflow:hidden;color:inherit;text-decoration:none}
 .card .pic{background:#2e3440;min-height:112px;position:relative;display:grid}.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card .word{background:#a91c21;color:#fff;font-weight:800;font-stretch:115%;font-size:23px;line-height:1.05;display:grid;place-items:center;text-align:center;padding:8px}
+.card .pic img[src$=svg]{object-fit:contain}
 .card .t{padding:12px 14px;display:grid;gap:3px;align-content:center}.card h3{font-size:19px}.card p{font-size:15px;line-height:1.38}.card small{font-size:13.5px;color:var(--soft)}
 .card:hover h3{color:var(--red)}
-@media(min-width:700px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.card .pic{aspect-ratio:16/9}.card .word{font-size:38px}.card .t{padding:16px 18px 20px;align-content:start;gap:6px}.card h3{font-size:22px}.card p{font-size:16px}}
+@media(min-width:700px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.card .pic{aspect-ratio:16/9}.card .t{padding:16px 18px 20px;align-content:start;gap:6px}.card h3{font-size:22px}.card p{font-size:16px}}
 @media(min-width:1040px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <main id="work" class="w"><h2>Projects</h2><div id="filter" role="group" aria-label="Show projects"></div><div id="grid"></div></main>
@@ -101,7 +101,7 @@ const P=[
 {id:'dc25',k:'d',n:'DC25 drone',s:'A small freestyle drone I designed from scratch',pic:'free25.webp',yr:'2026',st:'First one built, still improving it',m:[i('dc-real1.webp','The real thing, built'),i('free25.webp','Freestyle 2.5: wide X'),i('truex.webp','True X 2.5: even arms'),i('deadcat.webp','Deadcat 2.5: front arms swept back'),i('free3.webp','Freestyle 3: wide X with 3-inch props')],
  w:'I wanted to get better at CAD and build a drone for less than buying one. So I designed my own 2.5-inch frame, built it, and tried a few other layouts in CAD along the way.',
  d:['Designed it all in Fusion 360, with carbon plates and 3D-printed TPU parts','Made a canopy that hard-mounts a DJI O4 camera','Compared six arm layouts at three prop sizes for weight, balance, arm stiffness and camera view','Worked out the 4S power setup from the weight and what the motors can safely spin at','Wrote a Python add-in for Fusion that switches between the layouts'],b:'Fusion 360, Python, carbon fibre, TPU'},
-{id:'bb8',k:'d',n:'Full-size BB&#8209;8 droid',s:'Balances itself, drives around and recognizes faces',word:'BB&#8209;8',yr:'2023',st:'Finished',m:[],
+{id:'bb8',k:'d',n:'Full-size BB&#8209;8 droid',s:'Balances itself, drives around and recognizes faces',pic:'a-face.svg',yr:'2023',st:'Finished',m:[],
  w:'My biggest build so far, made as a project at Fleming College: a life-size droid that balances itself, moves on its own, recognizes people and talks with them.',
  d:['Face detection and recognition in real time on a Raspberry Pi','Self-balancing from encoder, IMU and ultrasonic sensor data, with an Arduino running the motors','Speech recognition, and spoken answers'],b:'Raspberry Pi, Arduino, Python, C++, OpenCV'},
 {id:'vicefpv',k:'g',n:'ViceFPV',s:'Fly a drone in GTA VI with a real FPV radio',pic:'fpv-water.jpg',vid:1,yr:'December 2026',st:'Released, free',m:[v('fpv-water','Low over the harbour'),v('fpv-alley','Through the cement works')],
@@ -146,7 +146,7 @@ const P=[
 {id:'vicemanual',k:'g',n:'Vice Manual',s:'Just the manual gearbox, with a key to turn',pic:'vm-key.webp',yr:'December 2026',st:'Finished, being posted',h:'What it does',m:[i('vm-key.webp','Turning the key to start the engine'),i('vm-gear.webp','In first, ready to go')],
  w:'For people who only want to shift for themselves. The camera stays the way the game has it.',
  d:['Works on cars, motorbikes and quads','Key start, stalling and a rev limiter you can feel','Refuses a downshift that would over-rev the engine','Automatic or manual at any time, with one shortcut'],b:'Lua, C++, ViceHook',g:1},
-{id:'vicewheelie',k:'g',n:'Vice Wheelie',s:'Wheelies, stoppies and bunny hops you control yourself',word:'Vice Wheelie',yr:'December 2026',st:'Released. Version 1.6 finished, being posted',h:'What it does',m:[],
+{id:'vicewheelie',k:'g',n:'Vice Wheelie',s:'Wheelies, stoppies and bunny hops you control yourself',pic:'wheelie.jpg',vid:1,yr:'December 2026',st:'Released. Version 1.6 finished, being posted',h:'What it does',m:[v('wheelie','Steering through traffic with the front wheel up')],
  w:'A wheelie in GTA is normally over in a second. Here it is a small game of its own: keep a needle on the green spot, and it gets harder the longer you hold it.',
  d:['Works on motorbikes, quads and bicycles','Steer with the front wheel up, at the angle you choose','Kickstart the engine with the stick','New in 1.6: the bike can hold the wheelie by itself'],b:'Lua, C++, ViceHook',l:[['Code',gh+'ViceWheelie']],g:1},
 {id:'driftcam',k:'g',n:'Vice Drift Cam',s:'Drift chase camera and in-car view for GTA VI',pic:'incar.jpg',vid:1,yr:'December 2026',st:'Released, free',m:[v('incar',"Driver's seat, hood and bumper views")],
@@ -155,13 +155,13 @@ const P=[
 {id:'carmap',k:'g',n:'GTA 6 rare car map',s:'An interactive map of hidden cars and garages',pic:'carmap.webp',yr:'December 2026',st:'Working',h:'What it does',m:[i('carmap.webp','336 places to find. Map: Open GTA 6 Map, CC BY 4.0')],
  w:'A map to find the rare cars and secret garages in GTA VI, with door codes and what is inside.',
  d:['Search and filter 336 places by type, area and vehicle','Tick off what you have found','Players can add their own finds','Works on a phone'],b:'JavaScript, HTML canvas'},
-{id:'labdata',k:'a',n:'Lab data pipeline',s:'Moves sample data between lab systems without retyping',word:'Lab data',yr:'2025',st:'Built for my job at SGS',m:[],
+{id:'labdata',k:'a',n:'Lab data pipeline',s:'Moves sample data between lab systems without retyping',pic:'a-lab.svg',yr:'2025',st:'Built for my job at SGS',m:[],
  w:'Sample data used to be typed from one system into another. This tool turns the export into files the analyzer software can import.',
  d:['Cleans and reformats the exported data','Checks it against quality-control rules','Cuts typing and manual errors'],b:'Python'},
-{id:'signalrgb',k:'a',n:'Homebridge SignalRGB',s:"Control a PC's RGB lights from the iPhone Home app and Siri",word:'RGB + Siri',yr:'January 2026',st:'Released, open source',h:'What it does',m:[],
+{id:'signalrgb',k:'a',n:'Homebridge SignalRGB',s:"Control a PC's RGB lights from the iPhone Home app and Siri",pic:'a-rgb.svg',yr:'January 2026',st:'Released, open source',h:'What it does',m:[],
  w:"SignalRGB runs the lights on my PC, but Apple Home couldn't see it. I wrote a plugin that connects the two and published it so anyone can install it.",
  d:['Switches for rainbow, solid color and pausing the lights','Talks to SignalRGB directly over the home network, with no cloud or account','Published on npm, so it installs from the Homebridge screen'],b:'TypeScript, Node.js, Homebridge, REST API',l:[['Code',gh+'homebridge-signalrgb'],['npm','https://www.npmjs.com/package/homebridge-signalrgb']]},
-{id:'server',k:'a',n:'Linux home server',s:'Runs my smart home and 3D printers',word:'Home server',yr:'Started in 2023',st:'Ongoing',m:[],
+{id:'server',k:'a',n:'Linux home server',s:'Runs my smart home and 3D printers',pic:'a-server.svg',yr:'Started in 2023',st:'Ongoing',m:[],
  w:"The self-hosted side of my house. It brings devices Apple Home doesn't support into the Home app and Siri, and looks after my 3D printers.",
  d:['Homebridge, which connects the devices to Apple HomeKit','A separate OctoPrint server and camera stream for each printer','Pi-hole to block ads on the network','My own web dashboard to watch it all'],b:'Linux, Homebridge, OctoPrint, Pi-hole, Python'},
 {id:'quads',k:'d',n:'My drones',s:'The FPV drones I build, tune and fly',pic:'shelf.webp',yr:'Ongoing',st:'Flying',h:'The list',m:[i('shelf.webp','Most of them on the shelf'),i('q-met.webp','Meteor75'),i('q-blue.webp','Fi-115, with my own printed canopy and antenna mount')],
@@ -171,7 +171,7 @@ const K={all:'All',d:'Drones and robots',g:'Game mods',a:'Apps and tools',h:'PC 
 const media=m=>`<figure>${m.v?`<video src="media/${m.v}.mp4" poster="media/${m.v}.jpg" controls muted loop playsinline preload="none"></video>`:`<img src="media/${m.i}" alt="${m.c}">`}<figcaption>${m.c}</figcaption></figure>`;
 function list(){
  $('filter').innerHTML=Object.entries(K).map(([k,t])=>`<button data-k="${k}" aria-pressed="${k===cat}">${t}</button>`).join('');
- $('grid').innerHTML=P.filter(p=>cat==='all'||p.k===cat).map(p=>`<a class="card" href="#${p.id}"><div class="pic${p.word?' word':''}">${p.word||`<img src="media/${p.pic}" alt="">`}</div><div class="t"><h3>${p.n}</h3><p>${p.s}</p><small>${p.yr}${p.vid?', with video':''}</small></div></a>`).join('')}
+ $('grid').innerHTML=P.filter(p=>cat==='all'||p.k===cat).map(p=>`<a class="card" href="#${p.id}"><div class="pic"><img src="media/${p.pic}" alt=""></div><div class="t"><h3>${p.n}</h3><p>${p.s}</p><small>${p.yr}${p.vid?', with video':''}</small></div></a>`).join('')}
 $('filter').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.k;list();$('filter').querySelector(`[data-k=${cat}]`).focus()}};
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const seen=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)e.target.play().catch(()=>{});else e.target.pause()},{threshold:.5});
