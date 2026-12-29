@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claus de la Guardia</title>
+<meta name="claude:search" content="Personal portfolio: a grid of projects you can filter by drones and robots, game mods, or apps and tools, or PC builds. Tap one to open its own page with videos, pictures, what was done, what it was built with and links to the code. Slate, white and red.">
+<meta name="description" content="Things Claus de la Guardia has built: drones, a droid, game mods, web apps and tools, with videos, pictures and code.">
+<meta property="og:title" content="Claus de la Guardia"><meta property="og:description" content="Drones, a droid, game mods, apps and tools I have built."><meta property="og:type" content="website"><meta property="og:url" content="https://claus-gs.github.io/"><meta property="og:image" content="https://claus-gs.github.io/media/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://claus-gs.github.io/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a91c21'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='%23fff'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171a20);--ink:light-dark(#1b1f27,#eef0f4);--soft:light-dark(#525a68,#aab1be);--line:light-dark(#d9dce2,#363c48);--red:light-dark(#b81f24,#ff7b78);--tint:light-dark(#f0f1f4,#20242c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:115%;line-height:1.1;margin:0;text-wrap:balance}h2{font-size:clamp(26px,3vw,34px)}p{margin:0;max-width:64ch}
+a{color:var(--red);text-underline-offset:3px}img,video{display:block;width:100%;height:auto}button{font:inherit;color:inherit}
+.w{padding-inline:max(16px,calc(50vw - 580px))}ul{margin:0;padding-left:20px;display:grid;gap:9px;align-content:start}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<div id="home">
+<style>
+#top{background:#2e3440;color:#fff;position:relative;overflow:hidden;padding-block:32px 24px}
+#top h1{font-size:clamp(34px,5vw,54px);font-weight:800}#top p{margin-top:12px;font-size:18px;max-width:40ch;color:#e3e7ee}#top a{color:#fff}#top .links{margin-top:8px}#top img{display:none}
+@media(min-width:760px){#top{padding-block:64px 52px}#top img{display:block;position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;object-position:60% 45%;-webkit-mask:linear-gradient(90deg,#0000,#000 40%);mask:linear-gradient(90deg,#0000,#000 40%)}#top>div{position:relative;max-width:420px}}
+</style>
+<header id="top" class="w"><img src="media/dc-iso.webp" alt="">
+<div><h1>Claus de la Guardia</h1><p>I build drones, robots and software. Tap any project to see videos, pictures and how I made it.</p>
+<div class="links"><a href="#skills">Skills</a><a href="#about">About me</a><a href="https://github.com/Claus-GS">GitHub</a><a href="#contact">Contact</a></div></div></header>
+
+<style>
+#work{padding-block:28px 56px}#filter{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+#filter button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:none;font-weight:600;font-size:16px;cursor:pointer}#filter button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#grid{display:grid;gap:12px}
+.card{display:grid;grid-template-columns:128px minmax(0,1fr);background:var(--tint);border-radius:8px;overflow:hidden;color:inherit;text-decoration:none}
+.card .pic{background:#2e3440;min-height:112px;position:relative;display:grid}.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .word{background:#a91c21;color:#fff;font-weight:800;font-stretch:115%;font-size:23px;line-height:1.05;display:grid;place-items:center;text-align:center;padding:8px}
+.card .t{padding:12px 14px;display:grid;gap:3px;align-content:center}.card h3{font-size:19px}.card p{font-size:15px;line-height:1.38}.card small{font-size:13.5px;color:var(--soft)}
+.card:hover h3{color:var(--red)}
+@media(min-width:700px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.card .pic{aspect-ratio:16/9}.card .word{font-size:38px}.card .t{padding:16px 18px 20px;align-content:start;gap:6px}.card h3{font-size:22px}.card p{font-size:16px}}
+@media(min-width:1040px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<main id="work" class="w"><h2>Projects</h2><div id="filter" role="group" aria-label="Show projects"></div><div id="grid"></div></main>
+<section id="skills" class="w sec"><h2>Skills</h2><dl>
+<div><dt>Embedded and electronics</dt><dd>ESP32, Raspberry Pi, Arduino, IMUs, encoders, ultrasonic sensors, motor drivers, UART, KiCad schematics, soldering and micro soldering</dd></div>
+<div><dt>PC building and repair</dt><dd>Custom builds, air and liquid cooling, cable management, hardware troubleshooting</dd></div>
+<div><dt>Programming</dt><dd>Python, C, C++, Rust, JavaScript, TypeScript, Node.js, Lua</dd></div>
+<div><dt>Apps and data</dt><dd>FastAPI, Flask, SQLite, REST APIs, WebSocket, Chart.js, data pipelines, OpenCV face recognition</dd></div>
+<div><dt>Drones</dt><dd>Betaflight PID and filter tuning, Blackbox log analysis, ExpressLRS, DJI O4, ESC firmware, power system sizing</dd></div>
+<div><dt>Design and fabrication</dt><dd>Fusion 360, Fusion add-ins in Python, carbon plate design, 3D printing in TPU and PLA</dd></div>
+<div><dt>AI and agents</dt><dd>Multi-agent workflows, agent roles and instructions, context and prompt design, human approval steps, Claude and OpenAI Codex</dd></div>
+<div><dt>Test and quality</dt><dd>Equipment calibration, ISO quality-control procedures, test records, data validation</dd></div>
+<div><dt>Systems and tools</dt><dd>Linux servers, Windows, Git and GitHub, automated testing, Homebridge, Pi-hole</dd></div></dl></section>
+
+
+
+
+<style>
+.sec{padding-block:52px}#skills dl,#setup dl{margin:22px 0 0;display:grid;gap:0 40px}#skills dl div,#setup dl div{padding:16px 0;border-top:1px solid var(--line)}dt{font-weight:700;font-size:18px}dd{margin:3px 0 0;color:var(--soft)}
+#about .txt{display:grid;gap:14px;align-content:start}#about,#about .cv{display:grid;gap:32px;align-content:start}#about .cv{gap:22px}#about .cv h3{font-size:18px}#about .cv p{color:var(--soft)}
+@media(min-width:760px){#skills dl,#setup dl{grid-template-columns:repeat(2,minmax(0,1fr))}#about{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:64px}}
+#setup{background:var(--tint)}#contact{background:#2e3440;color:#fff;padding-block:44px}#contact a{color:#fff}#contact p{margin-top:10px;font-size:18px}
+</style>
+<section id="about" class="w sec"><div class="txt"><h2>About me</h2>
+<p>I'm a computer engineering technology graduate based in Peterborough, Ontario. I work where hardware meets software: embedded systems, robotics, drones, and the tools that support them.</p>
+<p>At SGS, I operate and calibrate a LECO CS844 analyzer and report results under ISO quality-control procedures. I also built a Python data pipeline there that checks sample data and cuts manual errors.</p>
+<p>Outside work, I take projects from the first idea to something people can use. That has meant designing drone frames in CAD, building a self-balancing droid, and releasing open-source software. I also design AI agent workflows and use them in my own development, then test the results on real hardware.</p></div>
+<div class="cv"><div><h3>Carbon and Sulfur Analyst, SGS</h3><p>Lakefield, Ontario. June 2025 to present</p></div>
+<div><h3>Advanced Diploma, Computer Engineering Technology</h3><p>Fleming College. April 2024. Coursework included the BB&#8209;8 droid, SQL database design and a network security lab</p></div>
+<div><h3>Transport Canada RPAS Pilot Certificate</h3><p>Basic Operations. Advanced in progress</p></div>
+<div><h3>Languages</h3><p>English and Spanish</p></div></div></section>
+<section id="setup" class="w sec"><h2>My setup</h2><dl>
+<div><dt>PC</dt><dd>AMD Ryzen 7 9800X3D, NVIDIA GeForce RTX 5070 Ti, 32 GB Corsair Vengeance DDR5-6400, Windows</dd></div>
+<div><dt>3D printing</dt><dd>Bambu Lab A1, plus two Ender 3s run through OctoPrint and my own dashboard</dd></div>
+<div><dt>FPV gear</dt><dd>DJI Goggles N3 and a RadioMaster Pocket radio</dd></div>
+<div><dt>Boards</dt><dd>Raspberry Pi, Arduino and ESP32</dd></div></dl></section>
+<style>#bench{padding-block:48px}#bench dl{margin:20px 0 0}#bench dl div{display:grid;gap:2px;padding:14px 0;border-top:1px solid var(--line)}#bench dt{font-weight:700;font-size:19px}#bench dd{margin:0}@media(min-width:760px){#bench dl div{grid-template-columns:240px minmax(0,1fr);gap:24px}}</style>
+<section id="bench" class="w"><h2>What I'm working on next</h2><dl>
+<div><dt>Budgie recorder</dt><dd>A Raspberry Pi with a camera and two microphones, to work out which of my two budgies is talking. In design.</dd></div></dl></section>
+<footer id="contact" class="w"><h2>Get in touch</h2><p><a href="mailto:guardiaclaus8@gmail.com">guardiaclaus8@gmail.com</a><br><a href="https://github.com/Claus-GS">github.com/Claus-GS</a></p></footer>
+</div>
+
+<style>
+#one{padding-block:0 48px}.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}.bar a{display:inline-flex;align-items:center;min-height:52px;font-weight:600}
+#one header{padding-block:28px 22px}#one h1{font-size:clamp(32px,4.6vw,50px);font-weight:800;outline:0}#one header p{margin-top:10px;font-size:19px;color:var(--soft)}
+figure{margin:0}#one figure img,#one figure video{border-radius:8px;background:#2e3440}figcaption{margin-top:6px;font-size:14.5px;color:var(--soft)}
+.cols{display:grid;gap:32px;margin-top:32px}.cols section{display:grid;gap:12px;align-content:start}.cols h2{font-size:23px;margin-top:10px}.cols h2:first-child{margin-top:0}
+.facts{margin:0;display:grid;gap:14px;align-content:start;background:var(--tint);border-radius:8px;padding:20px}.facts dt{font-weight:700}.facts dd{margin:0}
+.pcs img{aspect-ratio:11/12;object-fit:cover}.quads img,.dc25 img{aspect-ratio:3/2;object-fit:cover}.more{display:grid;gap:18px;margin-top:32px}@media(min-width:760px){.cols{grid-template-columns:minmax(0,1fr) 320px;gap:48px}.more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nx{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-top:44px;padding-top:12px;border-top:1px solid var(--line)}.nx a{min-height:48px;display:inline-flex;align-items:center;font-weight:600}
+</style>
+<div id="one" hidden></div>
+
+<script>{
+const gh='https://github.com/Claus-GS/',lc='https://libertycity.net/files/';
+const v=(f,c)=>({v:f,c}),i=(f,c)=>({i:f,c});
+const P=[
+{id:'dc25',k:'d',n:'DC25 drone',s:'A small freestyle drone I designed from scratch',pic:'free25.webp',yr:'2026',st:'First one built, still improving it',m:[i('dc-real1.webp','The real thing, built'),i('free25.webp','Freestyle 2.5: wide X'),i('truex.webp','True X 2.5: even arms'),i('deadcat.webp','Deadcat 2.5: front arms swept back'),i('free3.webp','Freestyle 3: wide X with 3-inch props')],
+ w:'I wanted to get better at CAD and build a drone for less than buying one. So I designed my own 2.5-inch frame, built it, and tried a few other layouts in CAD along the way.',
+ d:['Designed it all in Fusion 360, with carbon plates and 3D-printed TPU parts','Made a canopy that hard-mounts a DJI O4 camera','Compared six arm layouts at three prop sizes for weight, balance, arm stiffness and camera view','Worked out the 4S power setup from the weight and what the motors can safely spin at','Wrote a Python add-in for Fusion that switches between the layouts'],b:'Fusion 360, Python, carbon fibre, TPU'},
+{id:'bb8',k:'d',n:'Full-size BB&#8209;8 droid',s:'Balances itself, drives around and recognizes faces',word:'BB&#8209;8',yr:'2023',st:'Finished',m:[],
+ w:'My biggest build so far, made as a project at Fleming College: a life-size droid that balances itself, moves on its own, recognizes people and talks with them.',
+ d:['Face detection and recognition in real time on a Raspberry Pi','Self-balancing from encoder, IMU and ultrasonic sensor data, with an Arduino running the motors','Speech recognition, and spoken answers'],b:'Raspberry Pi, Arduino, Python, C++, OpenCV'},
+{id:'vicefpv',k:'g',n:'ViceFPV',s:'Fly a drone in GTA VI with a real FPV radio',pic:'fpv-water.jpg',vid:1,yr:'December 2026',st:'Released, free',m:[v('fpv-water','Low over the harbour'),v('fpv-alley','Through the cement works')],
+ w:"The game has drone races, but they didn't feel like flying a drone. This lets me plug in my own radio and fly in acro, anywhere on the map.",
+ d:["Reads the radio over USB and uses Betaflight's default rates",'Turns the view on every frame the game draws, for about 0.1 to 0.2 ms a frame in my test flights','Wrote the flight model myself: thrust, gravity, drag and motor lag, with a 7 to 1 thrust to weight','Tried a full motor simulation too, but it flew worse, so I kept the simpler one','Built a menu inside the game for the camera and controls'],b:'C++, ViceHook',l:[['Code',gh+'ViceFPV'],['Download',lc+'file251761.html']],g:1},
+{id:'n3font',k:'a',n:'N3 Font',s:"Custom display fonts for DJI's Goggles N3",pic:'n3-app.webp',yr:'2026',st:'Released, free',m:[i('n3-app.webp','Pick a font, preview it, put it on the goggles')],
+ w:"DJI doesn't let you change the flight display font on these goggles. This Windows app does: a small library on the goggles hands DJI's screen my picture of the letters instead.",
+ d:['60 fonts included, or import your own',"DJI's files are never changed, and one button puts everything back",'If something looks wrong, the font turns itself off'],b:"Python, C, ARM Linux. Ported from tinkerglass's font mod, and runs with OpenN3Display",l:[['Code',gh+'n3-FontPicker']]},
+{id:'viceunleashed',k:'g',n:'ViceUnleashed',s:'Rally, manual gears, wheelies, stunts and new cameras for GTA VI',pic:'rally.jpg',vid:1,yr:'December 2026',st:'Released, free',m:[v('rally','A rally stage, with pace notes for the next corners'),v('drift','Drift camera, manual gears and the drift score'),v('plane','The air camera following a loop')],
+ w:'It began as separate mods: Vice Shift for gears, Vice Bike (later Vice Wheelie) for wheelies, and ViceRally. They worked so much better together that I merged them into one, with one menu.',
+ d:['Eight rally stages with spoken pace notes, a championship and time attack','Drive any road once and it becomes a new stage','Manual gears with a rev limiter, clutch and launch control','Wheelies on bikes, balanced by you or by the mod, and drag wheelies in cars','Flips, loops and rolls in helicopters and planes, with a camera that follows','A better airboat that can do 360s on the water','Automated tests run on GitHub with every change'],b:'Lua, C++, ViceHook',l:[['Code',gh+'ViceUnleashed'],['Download',lc+'file251354.html']],g:1},
+{id:'litefan',k:'a',n:'LiteFan',s:'A tiny fan and lighting controller for Windows',pic:'litefan.webp',yr:'December 2026',st:'In testing, code is public',h:'What it does',m:[i('litefan.webp','The whole app, opened from the tray')],
+ w:"The apps that come with motherboards are heavy and always running. LiteFan is one file of about 800 KB that controls my fans, graphics card and lights, and never goes online.",
+ d:['Finds the motherboard, fan chip, processor and graphics card by itself','Four cooling modes, or drag a bar to fix a speed','One color for the board, keyboard, headset and controller','Built to fail safe: fans go back to the original settings if it stops or crashes, and to full speed if a temperature is lost'],b:'Rust, Windows, NVIDIA NVML, USB HID',l:[['Code',gh+'LiteFan']]},
+{id:'binlet',k:'a',n:'Binlet',s:'Tidies desktop icons into bins',pic:'binlet.webp',yr:'December 2026',st:'Working, Microsoft Store next',h:'What it does',m:[i('binlet.webp','One open bin and three rolled up')],
+ w:'My desktop was full of icons. Binlet groups them into bins that roll up out of the way, and uses next to nothing when you are not touching it.',
+ d:['Draw a box around some icons and it offers to make a bin','Rest the mouse on a rolled-up bin to open it','Never deletes or overwrites a file, and one click puts everything back','Remembers the layout for each set of monitors'],b:'C, Windows API',l:[['Code',gh+'Binlet']]},
+{id:'agents',k:'a',n:'AI agent workflow',s:'A team of AI agents that reviews my code before I change it',pic:'agents.webp',yr:'2026',st:'Used on Volt Log',m:[i('agents.webp','How a full review runs')],
+ w:'One AI chat misses things. So I split the work between several agents, each with one job, and have them report back into a single plan. I set it up for Volt Log.',
+ d:['Gave each agent its own role: mapping, code review, security, tests, debugging and building','Wrote shared instructions and project context, so every agent starts with the same facts','Kept myself in charge: agents report first and only edit once I approve','Added an agent that reviews the others and suggests better instructions'],b:'Claude, OpenAI Codex, custom agents, AGENTS.md'},
+{id:'pcs',k:'h',n:'PC builds',s:'Custom desktops I put together, cable and set up',pic:'pc-lead.webp',yr:'Ongoing',st:'Several finished',m:[i('pc-lead.webp','Glass-front build with RGB fans and memory'),i('pc-white.webp','AORUS board with a white Thermalright liquid cooler, during assembly'),i('pc-rgb.webp','be quiet! air cooler and a GeForce RTX card'),i('pc-z390.webp','Gigabyte Z390 Designare build with a Thermalright liquid cooler'),i('pc-air.webp','MSI board, tower air cooler and a Gigabyte RTX card')],
+ w:'I like building PCs, and I like finding out why one won\'t work just as much. These are some of the machines I\'ve had on my desk.',
+ d:['Put together builds with both air and liquid cooling','Assembled, cabled and set up each one','Troubleshoot hardware problems','Do my own micro soldering'],b:'AMD and Intel platforms, NVIDIA RTX cards, liquid and air cooling'},
+{id:'voltlog',k:'a',n:'Volt Log',s:'Tracks drone batteries down to the single cell',pic:'volt-packs.webp',yr:'2026',st:'Working',m:[i('volt-packs.webp','Battery health at a glance (sample data)'),i('volt-pack.webp','One battery, a line for each cell (sample data)')],
+ w:"Small drones need a lot of small batteries, and they don't all age well. Volt Log tells me what's ready to fly and what to retire.",
+ d:['Warns about uneven cells and packs left charged too long','Logs flights, repairs and parts lists for new builds','Installs on a phone and opens offline','Runs on my own computer, with an automated test suite'],b:'Python, FastAPI, SQLite, JavaScript, Chart.js',l:[['Code',gh+'SmartLipoChecker']]},
+{id:'printers',k:'a',n:'3D printer dashboard',s:'One page to watch and control my 3D printers',pic:'print.webp',yr:'2026',st:'Working',m:[i('print.webp','Shown with simulated printers')],
+ w:'Temperatures, cameras, progress, filament left and what needs maintenance, for every printer in one place.',
+ d:['Emergency stop, with limits on heat and movement checked on the server','Alerts by browser, email, Discord or Telegram','Connects to a separate OctoPrint server for each printer','Works out filament use and cost for each print','Shows the health of the computer it runs on: processor, memory and disk'],b:'Python, Flask, WebSocket, OctoPrint',l:[['Code',gh+'WebInterface']]},
+{id:'cellreader',k:'a',n:'LiPo cell reader',s:'A small circuit that reads every cell in a drone battery',pic:'cell-reader.webp',yr:'2026',st:'Designed, prototyping',m:[i('cell-reader.webp','The circuit, redrawn from my KiCad schematic')],
+ w:'Volt Log is only as good as the numbers I type in. This board plugs into the balance lead of a battery with up to six cells and reads each one, so the readings can go in by themselves.',
+ d:['Used voltage dividers to bring up to 25.2 V down to under 3.3 V, which is safe for the ESP32','Gave each battery tap its own input, then subtracted neighbours to get each cell','Drew the schematic in KiCad and wrote the parts list','Next: finish the prototype and connect it to Volt Log'],b:'ESP32, KiCad, 0.1% resistors, JST-XH connector'},
+{id:'vicerally',k:'g',n:'Vice Rally',s:'Rally stages, a co-driver and a championship for GTA VI',pic:'vm-jump.webp',yr:'December 2026',st:'Finished, being posted',h:'What it does',m:[i('vm-jump.webp','Pace notes for the next corners'),i('vm-night.webp','A night stage'),i('vr-seat.webp','The same stage from the driver\'s seat'),i('vr-result.webp','The result screen, with splits and your best time')],
+ w:"The rally from ViceUnleashed as its own mod. You wait for the lights, then drive a dirt road while your co-driver calls the corners you can't see yet.",
+ d:['Eight stages, each driven both ways','A co-driver with a recorded voice, plus notes on the screen','A championship with four rallies, and time attack against yourself','Drive any road once and it becomes a stage with its own notes','Time of day, weather, and roads from dry to soaked'],b:'Lua, C++, ViceHook',l:[['Code',gh+'ViceRally']],g:1},
+{id:'viceshift',k:'g',n:'Vice Shift',s:'Manual gears, a drift camera and a drift score for GTA VI',pic:'vs-drift.webp',yr:'December 2026',st:'Released. Version 1.8 finished, being posted',h:'What it does',m:[i('vs-drift.webp','Third gear, with a seven-times drift combo'),i('vs-side.webp','The camera swings out with the slide')],
+ w:'The mod that started it all. You turn the key, shift your own gears and feel the rev limiter through the controller.',
+ d:['2 to 10 gears, with launch control and rev-matched downshifts','A drift camera and an in-car view that looks into the slide','A drift score with a combo, and a race mode for grip driving','Version 1.8 works next to my other mods'],b:'Lua, C++, ViceHook',l:[['Code',gh+'ViceShift']],g:1},
+{id:'vicedrag',k:'g',n:'ViceDrag',s:'Drag launches and wheelies in cars',pic:'drag.jpg',vid:1,yr:'December 2026',st:'Finished, being posted',h:'What it does',m:[v('drag','A launch and a long wheelie')],
+ w:'Launch a car, get the front wheels in the air and see how far you can hold them there.',
+ d:['Balance the car on a dial with the throttle, brake and stick','Ten difficulty levels, and the angle is up to you','Its own low camera from the side','Shows how many metres you held it'],b:'Lua, C++, ViceHook',g:1},
+{id:'vicemanual',k:'g',n:'Vice Manual',s:'Just the manual gearbox, with a key to turn',pic:'vm-key.webp',yr:'December 2026',st:'Finished, being posted',h:'What it does',m:[i('vm-key.webp','Turning the key to start the engine'),i('vm-gear.webp','In first, ready to go')],
+ w:'For people who only want to shift for themselves. The camera stays the way the game has it.',
+ d:['Works on cars, motorbikes and quads','Key start, stalling and a rev limiter you can feel','Refuses a downshift that would over-rev the engine','Automatic or manual at any time, with one shortcut'],b:'Lua, C++, ViceHook',g:1},
+{id:'vicewheelie',k:'g',n:'Vice Wheelie',s:'Wheelies, stoppies and bunny hops you control yourself',word:'Vice Wheelie',yr:'December 2026',st:'Released. Version 1.6 finished, being posted',h:'What it does',m:[],
+ w:'A wheelie in GTA is normally over in a second. Here it is a small game of its own: keep a needle on the green spot, and it gets harder the longer you hold it.',
+ d:['Works on motorbikes, quads and bicycles','Steer with the front wheel up, at the angle you choose','Kickstart the engine with the stick','New in 1.6: the bike can hold the wheelie by itself'],b:'Lua, C++, ViceHook',l:[['Code',gh+'ViceWheelie']],g:1},
+{id:'driftcam',k:'g',n:'Vice Drift Cam',s:'Drift chase camera and in-car view for GTA VI',pic:'incar.jpg',vid:1,yr:'December 2026',st:'Released, free',m:[v('incar',"Driver's seat, hood and bumper views")],
+ w:"Just the cameras from ViceUnleashed, for people who don't want the whole mod.",
+ d:['A chase camera that swings out with the slide',"A driver's view where your head looks into the drift",'Six presets, from steady to sharp','Tested to give the same view at 30 and 120 frames a second'],b:'Lua, C++, ViceHook',l:[['Code',gh+'ViceDriftCam']],g:1},
+{id:'carmap',k:'g',n:'GTA 6 rare car map',s:'An interactive map of hidden cars and garages',pic:'carmap.webp',yr:'December 2026',st:'Working',h:'What it does',m:[i('carmap.webp','336 places to find. Map: Open GTA 6 Map, CC BY 4.0')],
+ w:'A map to find the rare cars and secret garages in GTA VI, with door codes and what is inside.',
+ d:['Search and filter 336 places by type, area and vehicle','Tick off what you have found','Players can add their own finds','Works on a phone'],b:'JavaScript, HTML canvas'},
+{id:'labdata',k:'a',n:'Lab data pipeline',s:'Moves sample data between lab systems without retyping',word:'Lab data',yr:'2025',st:'Built for my job at SGS',m:[],
+ w:'Sample data used to be typed from one system into another. This tool turns the export into files the analyzer software can import.',
+ d:['Cleans and reformats the exported data','Checks it against quality-control rules','Cuts typing and manual errors'],b:'Python'},
+{id:'signalrgb',k:'a',n:'Homebridge SignalRGB',s:"Control a PC's RGB lights from the iPhone Home app and Siri",word:'RGB + Siri',yr:'January 2026',st:'Released, open source',h:'What it does',m:[],
+ w:"SignalRGB runs the lights on my PC, but Apple Home couldn't see it. I wrote a plugin that connects the two and published it so anyone can install it.",
+ d:['Switches for rainbow, solid color and pausing the lights','Talks to SignalRGB directly over the home network, with no cloud or account','Published on npm, so it installs from the Homebridge screen'],b:'TypeScript, Node.js, Homebridge, REST API',l:[['Code',gh+'homebridge-signalrgb'],['npm','https://www.npmjs.com/package/homebridge-signalrgb']]},
+{id:'server',k:'a',n:'Linux home server',s:'Runs my smart home and 3D printers',word:'Home server',yr:'Started in 2023',st:'Ongoing',m:[],
+ w:"The self-hosted side of my house. It brings devices Apple Home doesn't support into the Home app and Siri, and looks after my 3D printers.",
+ d:['Homebridge, which connects the devices to Apple HomeKit','A separate OctoPrint server and camera stream for each printer','Pi-hole to block ads on the network','My own web dashboard to watch it all'],b:'Linux, Homebridge, OctoPrint, Pi-hole, Python'},
+{id:'quads',k:'d',n:'My drones',s:'The FPV drones I build, tune and fly',pic:'shelf.webp',yr:'Ongoing',st:'Flying',h:'The list',m:[i('shelf.webp','Most of them on the shelf'),i('q-met.webp','Meteor75'),i('q-blue.webp','Fi-115, with my own printed canopy and antenna mount')],
+ w:'From tiny indoor whoops to a 5-inch. My own design, the DC25, has its own page.',
+ d:['Crux3','Meteor75','Air65','KayouMini','Fi-115','SpeedyBee Bee25','SpeedyBee Master3X','SpeedyBee Mario 5'],b:'Betaflight, ExpressLRS, DJI O4, printed TPU parts'}];
+const K={all:'All',d:'Drones and robots',g:'Game mods',a:'Apps and tools',h:'PC builds'},$=x=>document.getElementById(x);let cat='all',y=0;
+const media=m=>`<figure>${m.v?`<video src="media/${m.v}.mp4" poster="media/${m.v}.jpg" controls muted loop playsinline preload="none"></video>`:`<img src="media/${m.i}" alt="${m.c}">`}<figcaption>${m.c}</figcaption></figure>`;
+function list(){
+ $('filter').innerHTML=Object.entries(K).map(([k,t])=>`<button data-k="${k}" aria-pressed="${k===cat}">${t}</button>`).join('');
+ $('grid').innerHTML=P.filter(p=>cat==='all'||p.k===cat).map(p=>`<a class="card" href="#${p.id}"><div class="pic${p.word?' word':''}">${p.word||`<img src="media/${p.pic}" alt="">`}</div><div class="t"><h3>${p.n}</h3><p>${p.s}</p><small>${p.yr}${p.vid?', with video':''}</small></div></a>`).join('')}
+$('filter').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.k;list();$('filter').querySelector(`[data-k=${cat}]`).focus()}};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seen=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)e.target.play().catch(()=>{});else e.target.pause()},{threshold:.5});
+function show(){
+ const h=location.hash.slice(1),n=P.findIndex(p=>p.id===h),p=P[n];seen.disconnect();
+ if(!p){const was=!$('one').hidden;$('one').hidden=true;$('one').innerHTML='';$('home').hidden=false;const t=h&&$(h);if(was&&(!t||h==='work'))scrollTo(0,y);else if(t)t.scrollIntoView();return}
+ if(!$('home').hidden)y=scrollY;
+ const a=P[(n+P.length-1)%P.length],b=P[(n+1)%P.length];
+ $('home').hidden=true;$('one').hidden=false;
+ $('one').innerHTML=`<div class="bar w"><a href="#work">← All projects</a></div><article class="w"><header><h1 tabindex="-1">${p.n}</h1><p>${p.s}</p></header>${p.m[0]?media(p.m[0]):''}
+ <div class="cols"><section><h2>What it is</h2><p>${p.w}</p><h2>${p.h?p.h:p.k==='g'||p.id==='n3font'||p.id==='voltlog'||p.id==='printers'?'What it does':'What I did'}</h2><ul>${p.d.map(x=>`<li>${x}</li>`).join('')}</ul></section>
+ <dl class="facts"><div><dt>When</dt><dd>${p.yr}</dd></div><div><dt>Status</dt><dd>${p.st}</dd></div><div><dt>Built with</dt><dd>${p.b}</dd></div>${p.l?`<div><dt>Links</dt><dd class="links">${p.l.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</dd></div>`:''}</dl></div>
+ ${p.m.length>1?`<div class="more ${p.id}">${p.m.slice(1).map(media).join('')}</div>`:''}
+ ${p.g?'<p style="margin-top:28px;font-size:14.5px;color:var(--soft)">A fan-made mod built on ViceHook by Ethan Aldrich. Not made, endorsed by or affiliated with Rockstar Games or Take-Two Interactive.</p>':''}
+ <nav class="nx" aria-label="More projects"><a href="#${a.id}">← ${a.n}</a><a href="#${b.id}">${b.n} →</a></nav></article>`;
+ scrollTo(0,0);$('one').querySelector('h1').focus({preventScroll:true});
+ if(!calm)$('one').querySelectorAll('video').forEach(x=>seen.observe(x))}
+$('one').addEventListener('click',e=>{if(e.target.closest('.bar a')){e.preventDefault();location.hash='work'}});
+list();addEventListener('hashchange',show);show();
+}</script></body></html>
